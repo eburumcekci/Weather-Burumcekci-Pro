@@ -13,3 +13,6 @@ Next.js tabanlı, beş hava modelini birleştiren PWA.
 
 ## Vercel
 GitHub repository'sini Vercel'e import edin. Framework Preset otomatik olarak Next.js seçilmelidir.
+
+## Düzeltme 1.0.1
+`app/page.js` ve `app/globals.css` başındaki hatalı ters eğik çizgi kaldırıldı.
